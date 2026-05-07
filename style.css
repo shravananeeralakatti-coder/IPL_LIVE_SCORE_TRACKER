@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial;
+  background: #f2f2f2;
+  text-align: center;
+}
+
+h1 {
+  color: #222;
+}
+
+.buttons button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  background: #0077ff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#matches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.match-card {
+  background: white;
+  width: 320px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.teams {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.team img {
+  width: 80px;
+  height: 80px;
+}
+
+.status {
+  color: green;
+  font-weight: bold;
+}

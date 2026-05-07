@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 20px;
+
+  font-family: Arial, sans-serif;
+
+  background: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+#matches {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 20px;
+}
+
+.match-card {
+  width: 320px;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.teams {
+  display: flex;
+
+  justify-content: space-around;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.team {
+  text-align: center;
+}
+
+.team img {
+  width: 80px;
+  height: 80px;
+}
+
+.date {
+  text-align: center;
+
+  color: #0077ff;
+
+  font-weight: bold;
+}
